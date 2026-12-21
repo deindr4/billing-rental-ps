@@ -330,6 +330,11 @@ Setiap pemasangan memeriksa [rilis terbaru](https://github.com/deindr4/billing-r
 Bila ada versi baru, admin melihat catatan fiturnya di **Pemeliharaan sistem → Update aplikasi** beserta tombol unduh
 file `.exe`. Installer otomatis backup database sebelum update — data & pengaturan tetap.
 
+📘 **Langkah lengkap: [Panduan update](docs/panduan-update.md)** — PC rental, server cloud, TV, cara mengecek & masalah umum.
+
+Singkatnya untuk PC rental: unduh `BillingPS-Setup-<versi>.exe` → jalankan di PC rental → tunggu 2–5 menit →
+muat ulang halaman kasir (Ctrl + F5).
+
 ---
 
 ## Delta Cloud

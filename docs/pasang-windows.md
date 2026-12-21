@@ -150,11 +150,13 @@ Ingin tanpa PC menyala terus, atau TV & kasir tetap jalan saat PC mati? Lihat **
 ## 8. Update
 
 Aplikasi memeriksa rilis baru tiap 6 jam; admin melihat catatan fitur & tombol unduh di
-**Pengaturan → Pemeliharaan sistem → Update aplikasi**.
+**Sistem → Pemeliharaan sistem → Update aplikasi**.
 
 Jalankan installer versi baru di PC yang sama — wizard dilewati, otomatis: **backup database** → hentikan layanan →
 ganti program → perbarui database → nyalakan layanan. Data, pengaturan & login tetap. APK TV baru ikut terdaftar dan
 dikirim bertahap ke TV yang sedang tidak dipakai.
+
+Langkah demi langkah & cara mengatasi masalah: [Panduan update](panduan-update.md).
 
 ## 9. Uninstall
 
