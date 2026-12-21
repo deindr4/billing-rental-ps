@@ -54,6 +54,10 @@ Jalan di PC rental (offline-first) dan bisa disinkron ke server cloud (Delta Clo
     <td width="50%"><img src="docs/gambar/kasir-kelola-sesi.webp" alt="Kelola sesi"><br><sub><b>Kelola sesi</b> — tambah / kurangi waktu, simpan sisa waktu, F&B, aksesori, pause, pindah unit, bonus waktu, catatan TV, struk</sub></td>
   </tr>
   <tr>
+    <td><img src="docs/gambar/kasir-tambah-waktu-paket.webp" alt="Tambah waktu dengan paket harga"><br><sub><b>Tambah waktu pakai paket harga</b> — pilih paket (harga hemat) atau isi menit (tarif per jam); biaya & jam selesai baru langsung terlihat</sub></td>
+    <td><img src="docs/gambar/kasir-tambah-waktu-paket-rincian.webp" alt="Rincian tagihan setelah tambah waktu paket"><br><sub><b>Rincian setelah ditambah</b> — nama paket tercatat di tagihan & riwayat; salah pencet bisa dibatalkan</sub></td>
+  </tr>
+  <tr>
     <td><img src="docs/gambar/kasir-simpan-waktu.webp" alt="Simpan sisa waktu"><br><sub><b>Simpan sisa waktu</b> — berhenti lebih awal, sisa menit disimpan ke member & dipakai lain hari (Rp0); batas dari admin, PIN di atas batas</sub></td>
     <td><img src="docs/gambar/kasir-diskon.webp" alt="Diskon kasir"><br><sub><b>Diskon & voucher saat bayar</b> — persen / rupiah dengan alasan, PIN supervisor di atas batas; kode voucher / promo</sub></td>
   </tr>
